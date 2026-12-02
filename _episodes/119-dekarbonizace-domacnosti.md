@@ -10,7 +10,7 @@ summary:    |
     Nový kotel, tepelné čerpadlo, soláry na střeše nebo elektroauto: o takových věcech domácnost rozhoduje jednou za dvacet let a přitom musí odhadnout ceny energií daleko dopředu. Fakta o klimatu proto spočítala, jak si nízkoemisní opatření stojí proti svým fosilním alternativám v 81 kombinacích cen paliv, elektřiny, emisních povolenek a investic.
 
     S Kateřinou Kolouch Grabovskou a Jakubem Komárkem z Faktů o klimatu probíráme, kdy se vyplatí zateplení, kdy tepelné čerpadlo a kdy soláry nebo elektroauto, co čeká domácnosti, které topí hnědým uhlím, a co by jim mohlo pomoct. Řeč přijde i na to, proč se na jižní Moravě topí hlavně plynem a proč si dekarbonizací kupujeme i jistotu.
-spotify:    ""
+spotify:    "3dC8aAySQulpYSwE68oxsK"
 download:   ""
 guests:     [ kolouchova, komarek ]
 tags:       [ energetika, ekonomika ]
