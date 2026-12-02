@@ -11,7 +11,7 @@ summary:    |
 
     S Kateřinou Kolouch Grabovskou a Jakubem Komárkem z Faktů o klimatu probíráme, kdy se vyplatí zateplení, kdy tepelné čerpadlo a kdy soláry nebo elektroauto, co čeká domácnosti, které topí hnědým uhlím, a co by jim mohlo pomoct. Řeč přijde i na to, proč se na jižní Moravě topí hlavně plynem a proč si dekarbonizací kupujeme i jistotu.
 spotify:    "3dC8aAySQulpYSwE68oxsK"
-download:   ""
+download:   "https://anchor.fm/s/1039e0eb8/podcast/play/130510898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438183163-44100-2-506686358d62a.mp3"
 guests:     [ kolouchova, komarek ]
 tags:       [ energetika, ekonomika ]
 transcript: true
