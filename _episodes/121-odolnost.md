@@ -9,7 +9,7 @@ op-jak:     true
 summary:    |
     Covid, válka na Ukrajině, energetická krize, Trump, AI: lidé ve fokusních skupinách popisují dnešní dobu jako „vykloubenou z kloubu“. Klima se mezi jejich obavami propadá za válku a ceny energií a Green Deal se stal prohraným symbolem, přestože většina konkrétních opatření má podporu veřejnosti.
 
-    S Janem Krajhanzlem z Institutu 2050 navazujeme na náš rozhovor o české společnosti a klimatu. Mluvíme o tom, jak se za posledních deset let proměnila česká debata, proč jeho nová publikace staví na slově odolnost a jak mluvit o dekarbonizaci s lidmi, kteří mají plné kecky krizí. Řeč přijde i na ETS 2, akcelerační zóny a Akademii 2050.
+    S Janem Krajhanzlem z Institutu 2050 navazujeme na náš dřívější rozhovor o české společnosti a klimatu. Mluvíme o tom, jak se za posledních deset let proměnila česká debata, proč jeho nová publikace staví na slově odolnost a jak mluvit o dekarbonizaci s lidmi, kteří mají plné kecky krizí. Řeč přijde i na ETS 2, akcelerační zóny a Akademii 2050.
 spotify:    ""
 download:   ""
 guests:     [ krajhanzl ]
@@ -21,7 +21,7 @@ transcript: true
 
 Jan Krajhanzl z Institutu 2050 v epizodě nahrané u něj doma na mlýně v Pošumaví popisuje, jak se postoje Čechů ke klimatu a dekarbonizaci vyvíjely od roku 2015 do dneška: od obliby obnovitelných zdrojů a vlny Fridays for Future přes covid a energetickou krizi až k současné renesanci zelených témat díky influencerům a suchu. Vysvětluje také, proč je Green Deal prohraný jako symbol, ale ne jako soubor konkrétních opatření.
 
-Ve druhé části se věnujeme jeho nové publikaci Odolnost: komunikační průvodce do nejisté doby. Proč dává slovo odolnost větší smysl než bezpečnost nebo péče, čím ho naplnit, aby z něj nezbyl další buzzword, a jak stavět komunikaci jako most. Řeč přijde i na sociální sítě, debatu o ETS 2 a akceleračních zónách, která nás čeká, a na Akademii 2050, roční kurz pro lidi, kteří chtějí dekarbonizaci rozumět v celé šíři.
+Ve druhé části se věnujeme jeho nové publikaci Odolnost: komunikační průvodce do nejisté doby. Proč dává slovo odolnost větší smysl než bezpečnost nebo péče a čím ho naplnit, aby z něj nezbyl další buzzword. Řeč přijde i na sociální sítě, debatu o ETS 2 a akceleračních zónách, která nás čeká, a na Akademii 2050, roční kurz pro lidi, kteří chtějí dekarbonizaci rozumět v celé šíři.
 
 {% include 2050/guest-list.html %}
 
@@ -279,7 +279,7 @@ Máš dojem – a teď se ptám čistě osobně – že společnost jde dobrým 
 
 Přiznám se, že mám celou řadu obav a zdaleka se netýkají jen environmentálních věcí. Takže s tím, že jde společnost dobrým směrem, bych měl z řady důvodů problém se podepsat. Zároveň musím říct, že tohle v sobě moc neřeším. Profesně jsem se formoval, když jsem pracoval s dětmi a mladými lidmi z ulice, kteří měli bohatou trestnou činnost a od náctiletých let brali pervitin a podobně. To mě naučilo spíš módu harm reduction: přemýšlím, jak můžeme předejít nejhorším scénářům. Když jsem s nimi pracoval, nepřemýšlel jsem o tom, že z nich jednou budou lidé s tituly ze dvou vysokých škol a se stabilní rodinou, protože jsem viděl, že ta cesta je nepředstavitelně dlouhá. Viděl jsem ale, že dnes odpoledne jim můžu navrhnout nějaké téma, na kterém spolu můžeme zkusit pracovat, a příště by to třeba mohlo být takhle. Vycházel jsem z toho, co se děje teď a co je ovlivnitelné, spíš než abych si dával velké cíle, o kterých můžu popsat stohy stránek, ale nikdy se nenaplní.
 
-### Jak o klimatu mluvit se sousedy a řemeslníky
+### Jak o klimatu mluvit se sousedy
 {% include 2050/transcript-time.html time="42:13" %}
 
 {% include 2050/transcript-person.html id="holik" %}
@@ -332,7 +332,7 @@ A univerzální pravidlo: stavte komunikaci jako most. Ten musí dosáhnout na d
 
 Lidem, kteří říkají „to je těžké, to nezvládnu“: se svou babičkou mluvíte jinak než s manželkou, jinak než se sousedem, který vám vyhrožuje, že vám zastřelí psa, a jinak než s firmou, která vám už dlouho nevrátila peníze, které slíbila. Pořád jsme to my a pořád by to měla být konzistentní komunikace, ale vstupujeme do různých rolí – to ty taky dobře znáš z nenásilné komunikace. Letos jsme ale hodně jezdili za starosty a starostkami a za lidmi z místních akčních skupin a řešili jsme příběhy dobré praxe – co se jim v regionech daří v oblasti dekarbonizace. A tam by tipy byly úplně jiné než pro lidi z pražské pojišťovny.
 
-### Sociální sítě jako nutné zlo
+### Komunikace na sociálních sítích
 {% include 2050/transcript-time.html time="54:31" %}
 
 {% include 2050/transcript-person.html id="holik" %}
