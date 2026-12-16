@@ -10,7 +10,7 @@ summary:    |
     Klimatická konference COP31 v turecké Antalyi skončila bez závěrečné politické dohody a média to označila za selhání. Jenže zastřešující dokument je jen třešnička na dortu. Skutečná práce se odehrává ve stovkách technických jednání a ta nezmizela.
 
     Bavíme se o tom, proč státy raději odmítly slabý text bez zmínky o fosilních palivech, jak vypadají jednání bez USA, proč by Česko mělo na COPu dělat víc než jen sedět v bloku EU a co čekat od příštího COPu v Etiopii. Hostkami byly Romana Jungwirth Březovská a Barbora Kvasničková z Asociace pro mezinárodní otázky (AMO).
-spotify:    ""
+spotify:    "3yUUEK2QQfnN49HGAxM8Jk"
 download:   ""
 guests:     [ brezovska, kvasnickova ]
 tags:       [ klima, politika ]
