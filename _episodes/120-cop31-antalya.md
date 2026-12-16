@@ -11,7 +11,7 @@ summary:    |
 
     Bavíme se o tom, proč státy raději odmítly slabý text bez zmínky o fosilních palivech, jak vypadají jednání bez USA, proč by Česko mělo na COPu dělat víc než jen sedět v bloku EU a co čekat od příštího COPu v Etiopii. Hostkami byly Romana Jungwirth Březovská a Barbora Kvasničková z Asociace pro mezinárodní otázky (AMO).
 spotify:    "3yUUEK2QQfnN49HGAxM8Jk"
-download:   ""
+download:   "https://anchor.fm/s/1039e0eb8/podcast/play/131359480/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439350381-44100-2-ae606b6c34b718.mp3"
 guests:     [ brezovska, kvasnickova ]
 tags:       [ klima, politika ]
 transcript: true
